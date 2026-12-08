@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b101b" />
+  <meta name="description" content="Find the gap. Keep moving. A free arcade survival game with keyboard and touch controls." />
+  <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+  <title>Gap Dash — Find your opening</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Gap Dash home"><span class="brand-icon" aria-hidden="true"></span>GAP DASH<span class="edition">ARCADE / 01</span></a>
+    <div class="toolbar"><button id="sound" aria-pressed="false">Sound off</button><button id="pause" disabled aria-label="Pause game">Pause <kbd>P</kbd></button></div>
+  </header>
+  <main>
+    <aside class="intro" aria-label="About the game"><p class="eyebrow">A GAME BY TIMMYROW</p><h1>Find<br>your<br><em>opening.</em></h1><p class="lede">One square.<br>Endless close calls.</p><div class="side-rule"></div><p class="small">Dodge the walls.<br>Own the space between.</p></aside>
+    <section class="arena-shell" aria-label="Gap Dash game">
+      <div class="hud"><div><span class="hud-label">SCORE</span><strong id="score">0000</strong></div><div class="hud-center"><span id="level">WARM UP</span><div class="pace"><i id="pace-fill"></i></div></div><div class="best"><span class="hud-label">BEST</span><strong id="best">0000</strong></div></div>
+      <div id="arena" tabindex="0" role="application" aria-label="Dodge falling walls. Use left and right arrows or A and D, or drag on the playfield. P pauses.">
+        <div id="game"></div>
+        <div id="feedback" aria-hidden="true"></div>
+        <div id="overlay" class="overlay">
+          <div class="menu-content">
+            <p id="menu-kicker" class="eyebrow">FIND THE GAP. KEEP MOVING.</p>
+            <h2 id="menu-title">GAP<span>DASH<span class="title-dot">.</span></span></h2>
+            <p id="menu-copy">A little space is all you need.</p>
+            <div id="results" hidden><div><span>FINAL SCORE</span><strong id="final-score">0</strong></div><div><span>WALLS CLEARED</span><strong id="final-walls">0</strong></div></div>
+            <button id="start" class="primary">Let's dash <span aria-hidden="true">▸</span></button>
+            <p id="menu-hint">Press Space or Enter to start</p>
+          </div>
+        </div>
+        <div id="loading" class="loading">Opening the arena…</div>
+      </div>
+      <div class="arena-footer"><span class="player-key"><i></i> YOU</span><span id="status">SLIDE. SURVIVE. REPEAT.</span><span class="version">V1.0</span></div>
+    </section>
+    <aside class="guide"><p class="eyebrow">THE SHORT VERSION</p><div class="guide-step"><span class="guide-glyph" aria-hidden="true">↔</span><h3>Slide into place</h3><p><kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd><br>On touchscreens, drag to steer.</p></div><div class="guide-step"><span class="target-glyph" aria-hidden="true">◇</span><h3>Thread the center</h3><p>Clear a wall for 10 points.<br>A perfect pass adds 5 more.</p></div><p class="small challenge">The gaps get tighter.<br>How long can you stay clear?</p></aside>
+  </main>
+  <footer class="bottom"><span class="mobile-controls">← → / A D · Drag to steer</span><span class="desktop-footer">BUILT FOR ONE MORE TRY.</span><a href="https://github.com/TimmyRow/Gap-Dash" target="_blank" rel="noopener noreferrer">Source on GitHub</a></footer>
+  <p id="announcement" class="sr-only" aria-live="polite"></p>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
